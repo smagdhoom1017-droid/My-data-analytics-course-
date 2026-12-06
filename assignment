@@ -1,0 +1,98 @@
+STUDENT ASSIGNMENT
+SDLC • Agile • Jira • Git • GitHub
+Name: Magdhoom   Date: _____07/12/2026_______________
+Class / Batch: _________8.30 to 10.00am___data analytics weekday batch 
+Score: ______ / 10
+Instructions: Answer all 10 questions in your own words. Use examples wherever possible. For scenario-based
+questions, explain the steps you would take.
+Questions
+1.	What is SDLC? Explain its main phases in the correct order.
+
+Software development life cycle, the phases are 
+
+planning - product owner involved, Business analyst also involved 
+
+ requirement - business analyst, what is the business requirements (how many hrs work force, software, tools, modules and cost involved
+
+ design - front end developers involved, i.e. designing a page 
+ development - back-end developers involved in writing code to connect the front page created in design  
+
+ testing - QA engineers involved, test in the model created in above stage 
+
+ deployment – dev -ops engineer involved, releasing it to real time users e.g. Uploading in play store 
+
+ maintenance - It support engineers involved, sometime developers also involved to tweak settings / performance e.g. bug fixes 
+
+2. What is the difference between Agile and the Waterfall model? Give one advantage of Agile.
+                       agile works on the  model of  splitting of work in to phases and working along with all phases where simultaneously  improvement can be made based on the feedback received at each phase , work happen in small cycle , repetitive mode in a collaborative environment , cost is less and no man power wasted , goal achieved sooner
+Waterfall model involves going step by step and each phase kicks start only when previous module or phase over, end product seen at last only feedback can also be seen at last, time consuming and end product may vary with requirements 
+             
+3. What is a Sprint in Agile? Briefly explain the purpose of Sprint Planning and the Daily Stand-up.
+
+sprint is nothing but a duration for each module to be worked in the project, usually one sprint is 1to 4 weeks 
+
+sprint planning, it includes the real time / backlog work allocation i.e. creating plan to deliver task 
+
+daily stand up – it is the feedback call to discuss the improvements and pass feedback 
+
+4. What are a Product Backlog and a Sprint Backlog? How are they different?
+         
+ product backlog – a list that need to be done and need to be prioritized, that need to be built 
+
+sprint back log is the list of the list of work to be completed within 1 to 2 weeks’ time frame  
+
+
+5. What is Jira? Explain how you would create and track a task or bug using a Jira workflow such as To Do, In Progress and Done.
+JIRA – is a project management tool -- plan, track and manage tool 
+JIRA --- Create a task or bug -- summary issue --- add description ---- assignee & add priority -- add sprint and labels --- click create 
+
+tracking it ( to do, in progress, done ) ---- go to backlog option  ( move the sprint in order ) ---- once work done change the sub type of the task , to do or in progress or done 
+
+1.	6. What is the difference between an Epic, a User Story, a Task and a Bug in Jira?
+
+Epic - it is the whole story assigned by product owner it is subdivided as task (  eg : build a check out page)
+
+a user story -- as a (type of user) want to (achieve some goal) so that (goal achieved) - problem statement to be finished in a 1 to 2 sprint (eg: to have buttons, what data collected, save card)
+
+a task -- as to do item, technical or general ( eg . to repeat above steps in loop)
+
+Bug -- glitch in final product ( eg ; while checkout website error) 
+
+7. What is Git, and why is version control important when multiple developers work on the same project?
+
+GIT – a versioning control tool, versioning control important because it retains only latest version to client 
+without versioning tool we can’t trace who did changes to the file / project and what update has been done 
+without versioning we can’t retain the previous one (file) 
+without versioning tool there will be a conflict in centralized storage 
+
+8. Explain the purpose of these Git commands: git status, git add, git commit and git push.
+
+Git status:  it checks the status of file whether modified, added or remain unsaved 
+
+git add: add file to the stagging area, i.e temporary storage 
+
+git commit - saving the file 
+
+Git push – push the code from git tool to the coding platform 
+
+
+9. What is the difference between Git and GitHub? Also explain the difference between git fetch and git pull.
+
+Git is the version control software installed locally on our computer to track file changes, whereas GitHub is a cloud-based hosting platform 
+
+git fetch, gets codes from local repository 
+git pull gets the recent version from local storage area immediately (git pull = git fetch + git merge) 
+
+10. Scenario: Your team is building an online shopping application. Explain how SDLC, Agile, Jira, Git and GitHub would be used together from planning the work to delivering the code.
+
+SDLC is the whole structure for building & developing the shopping app
+phases are Planning → Design → Coding → Testing → Deployment → Maintenance.
+Agile is the iterative (repeating task) working style, 
+instead of building the shopping card whole year, agile splits the process (work) in to sprints and deliver within time frame using the feedback (sprint = 1or 2 weeks cycle)
+Jira tracks the tasks looks for high and low priority while assigning work,
+for example taking one of the task in shopping cart , lets say building check out button , that is scheduled as one of the work in JIRA tool and people assign the work and status changed from to do to in progress when a user  assign it to them 
+Git saves code changes at local system where we create a branch, write code and save locally 
+ git push is used to upload code from Git to GitHub. Teammates review code, automated tests run, and once approved, code is merged into the main branch and deployment done in respective forum i.e play store
+•	Finally, move the Jira ticket to Done.
+
+
